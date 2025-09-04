@@ -1,0 +1,102 @@
+[
+  {
+    "_id": "662fa5e4b0c5a1a5f7e1b2c3",
+    "title": "The Future of AI in Everyday Life",
+    "content": "Artificial intelligence is becoming increasingly integrated into our daily routines, from smart assistants to personalized recommendations...",
+    "category": "Technology",
+    "tags": ["AI", "Future", "Innovation"],
+    "author_id": "661a3b2f6c5e2b001e8c0d9a",
+    "author_name": "Afra Anjum Subha",
+    "author_photo": "https://i.ibb.co/FqhFdHYf/tec.jpg"
+  },
+  {
+    "_id": "662fa5e5b0c5a1a5f7e1b2c4",
+    "title": "10 Tips for a Healthier Lifestyle",
+    "content": "A healthy lifestyle involves eating well, staying active, and maintaining a positive mindset. Here are 10 practical tips you can follow...",
+    "category": "Health",
+    "tags": ["Health", "Wellness", "Fitness"],
+    "author_id": "661a3b2f6c5e2b001e8c0d9b",
+    "author_name": "Tarek Rahman",
+    "author_photo": "https://i.ibb.co/rfFwy1SQ/Health.jpg"
+  },
+  {
+    "_id": "662fa5e6b0c5a1a5f7e1b2c5",
+    "title": "Exploring the Beauty of the Sundarbans",
+    "content": "The Sundarbans is one of the largest mangrove forests in the world and home to the majestic Royal Bengal Tiger...",
+    "category": "Travel",
+    "tags": ["Nature", "Bangladesh", "Adventure"],
+    "author_id": "661a3b2f6c5e2b001e8c0d9c",
+    "author_name": "Jannat Mitu",
+    "author_photo": "https://i.ibb.co/5h3Q8Sb7/Travel.jpg"
+  },
+  {
+    "_id": "662fa5e7b0c5a1a5f7e1b2c6",
+    "title": "Beginner’s Guide to Investing in the Stock Market",
+    "content": "Investing doesn't have to be complicated. With some basic knowledge and patience, anyone can start building wealth...",
+    "category": "Finance",
+    "tags": ["Investment", "Stock Market", "Wealth"],
+    "author_id": "661a3b2f6c5e2b001e8c0d9d",
+    "author_name": "Arman Hossain",
+    "author_photo": "https://i.ibb.co/B57kwscr/finans.jpg"
+  },
+  {
+    "_id": "662fa5e8b0c5a1a5f7e1b2c7",
+    "title": "How to Stay Productive While Working Remotely",
+    "content": "Remote work has its perks, but also challenges. Here are some productivity hacks that actually work...",
+    "category": "Career",
+    "tags": ["Remote Work", "Productivity", "Work-Life Balance"],
+    "author_id": "661a3b2f6c5e2b001e8c0d9e",
+    "author_name": "Niloy Hasan",
+    "author_photo": "https://i.ibb.co/pv9vQRpC/working.jpg"
+  },
+  {
+    "_id": "662fa5e9b0c5a1a5f7e1b2c8",
+    "title": "Mastering React: From Beginner to Pro",
+    "content": "React is one of the most popular JavaScript libraries for building modern web applications. Learn its core concepts...",
+    "category": "Programming",
+    "tags": ["React", "Web Development", "JavaScript"],
+    "author_id": "661a3b2f6c5e2b001e8c0d9f",
+    "author_name": "Hasib Mahmud",
+    "author_photo": "https://i.ibb.co/cnGPVSZ/program.jpg"
+  },
+  {
+    "_id": "662fa5eab0c5a1a5f7e1b2c9",
+    "title": "The Power of Mindfulness in Stress Management",
+    "content": "Mindfulness is a powerful tool for reducing stress and improving mental health. Let’s explore how to practice it effectively...",
+    "category": "Mental Health",
+    "tags": ["Mindfulness", "Stress", "Well-being"],
+    "author_id": "661a3b2f6c5e2b001e8c0da0",
+    "author_name": "Sumaiya Jahan",
+    "author_photo": "https://i.ibb.co/DmWyqrF/mental.jpg"
+  },
+  {
+    "_id": "662fa5ebb0c5a1a5f7e1b2ca",
+    "title": "Why Learning Python is a Smart Career Move",
+    "content": "Python is beginner-friendly, powerful, and widely used across data science, web development, automation, and more...",
+    "category": "Education",
+    "tags": ["Python", "Career", "Programming"],
+    "author_id": "661a3b2f6c5e2b001e8c0da1",
+    "author_name": "Rakibul Islam",
+    "author_photo": "https://i.ibb.co/Nnjps2WB/workshop.jpg"
+  },
+  {
+    "_id": "662fa5ecb0c5a1a5f7e1b2cb",
+    "title": "Sustainable Living: Small Changes That Matter",
+    "content": "Going green doesn’t require a complete lifestyle overhaul. Here are some small changes that can make a big impact...",
+    "category": "Environment",
+    "tags": ["Sustainability", "Eco-Friendly", "Lifestyle"],
+    "author_id": "661a3b2f6c5e2b001e8c0da2",
+    "author_name": "Faria Mahjabin",
+    "author_photo": "https://i.ibb.co/XfwCgfGj/Culture-Music.jpg"
+  },
+  {
+    "_id": "662fa5edb0c5a1a5f7e1b2cc",
+    "title": "Top 5 UI/UX Design Trends in 2025",
+    "content": "UI/UX design is evolving rapidly. Here are the top trends you should watch out for this year...",
+    "category": "Design",
+    "tags": ["UI", "UX", "Trends"],
+    "author_id": "661a3b2f6c5e2b001e8c0da3",
+    "author_name": "Sadia Afreen",
+    "author_photo": "https://i.ibb.co/S4r9dq5n/creative.jpg"
+  }
+]
